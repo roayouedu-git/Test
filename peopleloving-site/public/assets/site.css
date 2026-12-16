@@ -27,7 +27,7 @@ h1,h2,h3,.sum{word-break:keep-all}
 .burger{margin-left:auto;background:none;border:0;cursor:pointer;width:44px;height:44px;display:grid;place-content:center;gap:4px}
 .burger span{display:block;width:20px;height:3px;background:#222}
 .all{display:none;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;padding-top:20px;padding-bottom:24px}
-.open .all{display:grid}.all div{display:grid;gap:4px;font-size:15px}.all b{color:var(--g);margin-bottom:4px}
+.open .all{display:grid}.all div{display:grid;gap:4px;align-content:start;font-size:15px}.all b{color:var(--g);margin-bottom:4px}
 
 /* quick menu (follows scroll) */
 .quick{position:fixed;right:16px;top:160px;z-index:30;width:90px;background:#fff;border:1px solid var(--line);font-size:12.5px;text-align:center}

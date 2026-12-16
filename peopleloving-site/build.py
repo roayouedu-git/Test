@@ -44,7 +44,7 @@ def page(path, title, desc, h1, summary, body, crumbs, faqs=None, extra_js=""):
     sec = PAGESEC.get(slug, "why")
     lnb = "".join(f'<a class="{"on" if u==path else ("todo" if u=="#" else "")}" href="{rel+u if u!="#" else "#"}"{" title=\'기존 사이트 내용 이전 예정\'" if u=="#" else ""}>{n}</a>' for u,n in SEC[sec][2])
     gnb = "".join(f'<div class="dd"><a href="{rel}{u}">{n}</a>' + ("<div class='sm'>" + "".join(f'<a href="{rel}{su}">{sn}</a>' for su,sn in subs) + "</div>" if subs else "") + "</div>" for u,n,subs in GNB)
-    allmenu = "".join(f'<div><b><a href="{rel}{u}">{n}</a></b>' + "".join(f'<a href="{rel}{su}">{sn}</a>' for su,sn in (subs or [(u,n)])) + "</div>" for u,n,subs in GNB) + f'<div><b>상담</b><a href="{rel}apply.html">상담 신청</a><a href="{rel}faq.html">자주 묻는 질문</a><a href="{rel}contact.html">오시는 길</a></div>'
+    allmenu = "".join(f'<div><b><a href="{rel}{u}">{n}</a></b>' + "".join(f'<a href="{rel}{su}">{sn}</a>' for su,sn in (subs or [])) + "</div>" for u,n,subs in GNB) + f'<div><b>상담</b><a href="{rel}apply.html">상담 신청</a><a href="{rel}faq.html">자주 묻는 질문</a><a href="{rel}contact.html">오시는 길</a></div>'
     bc = "" if slug=="index" else '<p class="crumb"><a href="'+rel+'index.html">홈</a> › ' + " › ".join(f'<a href="{rel}{u}">{n}</a>' for n,u in crumbs) + "</p>"
     doc = f'''<!doctype html>
 <html lang="ko">
