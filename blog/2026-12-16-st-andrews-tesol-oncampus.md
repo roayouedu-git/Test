@@ -1,13 +1,13 @@
-# 세인트앤드류스 테솔 석사(캠퍼스) | 영국 1위 대학에서 1년 만에 TESOL 석사, 학비·입학조건·장학금 정리 (2027 입학)
+# 세인트앤드류스 테솔(TESOL) 석사 캠퍼스 과정 | 영국 테솔 석사 1년, 학비·입학조건·£8,000 장학금 총정리 (2027)
 
 카테고리: 석사·프리마스터
-태그: #세인트앤드류스 #세인트앤드류스테솔 #TESOL석사 #영국테솔 #영국석사 #영어교사 #영국유학 #사람사랑유학원
+태그: #세인트앤드류스 #세인트앤드류스테솔 #세인트앤드류스대학교 #영국테솔 #영국테솔석사 #TESOL석사 #테솔석사 #영국석사 #영어교사 #영국유학 #사람사랑유학원
 
 ---
 
 안녕하세요, 영국유학 전문 사람사랑유학원입니다.
 
-지난 글에서 **일하면서 듣는 세인트앤드류스 온라인 테솔 석사**를 소개해 드렸는데요.
+어제 올린 **세인트앤드류스 온라인 테솔 석사** 글에 생각보다 많은 분들이 찾아와 주셨습니다. 감사합니다!
 "그럼 직접 영국에 가서 공부하는 과정은 어떻게 다른가요?"라는 질문을 정말 많이 받았습니다.
 
 오늘은 세인트앤드류스 대학교에서 **직접 캠퍼스를 다니며 1년 만에 마치는 TESOL 석사**를 정리해 드립니다.
@@ -98,7 +98,11 @@
 - Action Research and Reflection for Education Practitioners (실행 연구와 성찰)
 - Education and Researching (교육 연구 방법)
 
-### 선택 과목 & 전공 심화(Specialism) 5가지
+### 선택 과목 3개 고르는 방법
+- **EAP** 또는 **Teaching Young Learners** 중 1과목
+- **Assessment & Evaluation, English Medium Instruction, Technology for Teaching** 중 2과목
+
+### 전공 심화(Specialism) 5가지
 원하면 한 분야를 골라 **"MSc TESOL with ○○"** 로 학위명에 표기할 수 있습니다.
 - Assessment and Evaluation (평가)
 - English for Academic Purposes, EAP (학술 영어)
@@ -107,6 +111,13 @@
 - Technology for Teaching (에듀테크)
 
 💡 **어린이·초등 영어를 가르치시는 분**은 Teaching Young Learners, **대학·어학원 강의를 목표로 하시는 분**은 EAP 심화를 많이 고려합니다.
+
+### 시험 없이 과제로만 평가합니다
+- 모든 과목은 **에세이, 사례 분석, 연구 계획서, 교재 개발, 녹화 발표** 같은 과제로 평가합니다.
+- 각 과목 성적의 **20%는 주간 온라인 토론(Forum)** 참여로 매겨집니다.
+- 캠퍼스 과정은 강의와 소그룹 세미나, 교수 면담 시간(Office Hours)으로 진행됩니다.
+
+💡 같은 학과(IELLI)에는 **Digital Education(디지털 교육)**, **International Education(국제교육)** 석사도 있습니다. 교육 행정·에듀테크 쪽을 생각하신다면 함께 비교해 보세요.
 
 ---
 
@@ -131,6 +142,22 @@
 
 ---
 
+## ❓ 자주 묻는 질문
+
+**Q. 영어 전공이 아니어도 세인트앤드류스 테솔 석사에 갈 수 있나요?**
+네. 전공 무관으로 2:1(4.0 만점 3.0~3.3) 이상이면 지원할 수 있고, 학점이 부족하면 관련 경력과 자격증으로 대신할 수 있습니다.
+
+**Q. 강의 경력이 없어도 되나요?**
+경력이 없어도 지원은 가능합니다. 다만 £8,000 장학금은 약 6개월 이상의 관련 경력이 있어야 받을 수 있습니다.
+
+**Q. 온라인으로 따도 같은 학위인가요?**
+네. 캠퍼스와 온라인 모두 같은 MSc TESOL 학위이고 같은 과목을 같은 시기에 배웁니다. 차이는 수업 방식, 기간, 학비입니다.
+
+**Q. 시험이 있나요?**
+없습니다. 모든 과목이 과제로 평가됩니다.
+
+---
+
 ## 🙋 사람사랑유학원은 세인트앤드류스 대학교 한국 대표 사무소입니다
 
 사람사랑유학원은 **St Andrews 대학교 한국 대표 사무소**로서 아래 과정을 함께 진행합니다.
@@ -147,4 +174,4 @@
 
 ---
 
-출처: University of St Andrews 공식 홈페이지 TESOL MSc (September 2027), Postgraduate tuition fees, English language requirements Profile 7-D (2026년 12월 확인). 학비·조건은 학교 사정에 따라 바뀔 수 있습니다.
+출처: University of St Andrews 공식 홈페이지 TESOL MSc (September 2027), Postgraduate tuition fees, English language requirements Profile 7-D, IELLI Postgraduate Taught Programmes 안내 자료 (2026년 12월 확인). 학비·조건은 학교 사정에 따라 바뀔 수 있습니다.
